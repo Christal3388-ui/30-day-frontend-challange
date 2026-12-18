@@ -1,0 +1,4 @@
+h1 {color: red;} /* element:0,0,0,1 */
+heading {color: green;} /* class: 0,0,1,0 */
+#title {color: blue;} /* ID: 0,1,0,0 */
+body {color: blueviolet; font-size: 24px;}
