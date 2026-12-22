@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+header {position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 0;
+}
+.navbar {
+    background-color: rgb(141, 193, 235);
+    overflow: hidden;
+    border-bottom: 3px solid #061a67;
+    margin: 0;
+    position: relative;
+    padding: 20px; 
+}
+.navbar img {
+    height: 50px;
+    margin-left: 80px;
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+}
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 80px;
+}
+.navbar ul a {
+    text-decoration: none;
+    color: white;
+}
+#box {
+    position:absolute;
+    right: 100px;
+    top: 22px;
+}
+#box a {
+    text-decoration: none;
+    color: white;
+    background-color: #061a67;
+    border-radius: 5px;
+    padding: 10px;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    min-height: 6vh;
+}
+p {
+    text-align: center;
+}
+.parent-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px;
+    align-items: center;
+}
+.child-container-1 {
+    background-color: #f28b82;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    flex: 1 1 250px;
+}
+.child-container-2 {
+    background-color: #fbbc04;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    flex: 1 1 250px;
+}
+.child-container-3 {
+    background-color: #34a853;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    flex: 1 1 250px;
+}
+.child-container-4 {
+    background-color: #4285f4;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    flex: 1 1 250px;
+}
+    </style>
+</head>
+<body>
+    <header> 
+        <nav class="navbar">
+            <img src="Img/My pics 2.jpeg" alt="logo">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+            <div id="box"><a href="../contact.html">Contact Us</a></div>
+        </nav>
+    </header>
+    <main>
+        <br>
+        <h1> PRACTICE TIME </h1>
+        <p>Welcome to the practice session. Here you can improve your skills and try out new things.</p>
+        <p>Feel free to explore different exercises and challenges to enhance your learning experience.</p>
+        <br><br><br>
+        <div class="parent-container">
+            <div class="child-container-1">HTML</div>
+            <div class="child-container-2">CSS</div>
+            <div class="child-container-3">JavaScript</div>
+        </div>
+    </main>
+</body>
+</html>
