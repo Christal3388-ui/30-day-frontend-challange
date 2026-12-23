@@ -1,0 +1,82 @@
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    margin: 0;
+    padding: 0;
+}
+nav.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #99c5f0;
+    border-bottom: 3px solid #103c6b;
+    
+}
+nav.navbar img {
+    height: 50px;
+    margin-left: 80px;
+    border-radius: 50px;
+}
+nav.navbar ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 40px;
+    flex-direction: row;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+@media (min-width: 768px) {nav.navbar ul li {
+    margin: 0 10px;
+    flex-direction: column;
+}
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+nav.navbar a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+button.book-now {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-right: 80px;
+    height: 30px;
+    width: 120px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 1px solid #154c86;
+}
+h1 {
+    text-align: center;
+}
+p {
+    text-align: center;
+}
+@media (min-width: 1024px) {
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+}
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.gallery-img-1 {
+    grid-column: span 2;
+    max-width: 100%; height: auto;
+}
