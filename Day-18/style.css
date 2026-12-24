@@ -1,0 +1,169 @@
+:root {
+    --primary-color: #151336;
+    --secondary-color: #ed5252;
+    --text-color: #131313;
+    --card-bg-color: #e1e0f3;
+    --card-hover-bg-color: #dcdcf0;
+    --card-hover-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+header.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #837cea;
+}
+header.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+header.navbar ul li {
+    display: inline;
+}
+header.navbar ul li a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+header.navbar ul li a:hover {
+    color: #ed5252;
+}
+header.navbar ul li a:focus-visible {
+    color: #ed5252;
+}
+header.navbar ul li a.active {
+    background-color: #ed5252;
+    color: #363333;
+}
+header.navbar button#mybutton {
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: #fff;
+    border: 1px solid #333;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+header.navbar button#mybutton:hover {
+    background-color: #ed5252;
+    color: #363333;
+}
+header.navbar button#mybutton:focus-visible {
+    outline: 2px solid #ed5252;
+    outline-offset: 2px;
+}
+header.navbar button#mybutton:active {
+    background-color: #ed5252;
+    color: #363333;
+}
+@media (max-width: 768px) {
+    header.navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    header.navbar ul {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+#media {
+    background-color: #837cea;
+    padding: 20px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+#card1 {
+    background-color: #e1e0f3;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px 0;
+    color: var(--primary-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+#card1:hover {
+    background-color: #dcdcf0;
+    color: #b32b2b;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+#card1:focus-visible {
+    outline: 2px solid #ed5252;
+    outline-offset: 2px;
+}
+#card1:active {
+    background-color: #dcdcf0;
+    color: #b32b2b;
+}
+#card2 {
+    background-color: #e1e0f3;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px 0;
+    color: var(--primary-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+#card2:hover {
+    background-color: #dcdcf0;
+    color: #b32b2b;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+#card2:focus-visible {
+    outline: 2px solid #ed5252;
+    outline-offset: 2px;
+}
+#card2:active {
+    background-color: #dcdcf0;
+    color: #b32b2b;
+}
+#card3 {
+    background-color: #e1e0f3;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px 0;
+    color: var(--primary-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+#card3:hover {
+    background-color: #dcdcf0;
+    color: #b32b2b;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+#card3:focus-visible {
+    outline: 2px solid #ed5252;
+    outline-offset: 2px;
+}
+#card3:active {
+    background-color: #dcdcf0;
+    color: #b32b2b;
+}
+#card4 {
+    background-color: #e1e0f3;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px 0;
+    color: var(--primary-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+#card4:hover {
+    background-color: #dcdcf0;
+    color: #b32b2b;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+#card4:focus-visible {
+    outline: 2px solid #ed5252;
+    outline-offset: 2px;
+}
+#card4:active {
+    background-color: #dcdcf0;
+    color: #b32b2b;
+}
